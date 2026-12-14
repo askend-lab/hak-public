@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@asteasolutions/zod-to-openapi": "^7.3.4",
-    "@types/aws-lambda": "^8.10.160",
+    "@types/aws-lambda": "^8.10.165",
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^20.10.6",
